@@ -1,5 +1,5 @@
-# Stackable 2.1.1!
+# Stackable 2.1.2!
 
-a port to 26.4!
+a port to 26.4! Some minor code changes, but nothing breaking from the previous build.
 
-+ Simple version bump to 26.2, no major code changes.
++ Version bump to 26.4.
